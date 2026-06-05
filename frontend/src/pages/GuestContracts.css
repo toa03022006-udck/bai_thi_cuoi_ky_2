@@ -1,0 +1,33 @@
+.contract-page { background: var(--bg); min-height:100vh; padding:24px; font-family: var(--font); }
+.contract-shell { max-width:1200px; margin:0 auto; }
+.contract-title { color:#0b4a8b; margin-bottom:14px; }
+.contract-loading, .contract-empty { background:#fff; padding:20px; border-radius:14px; box-shadow:0 8px 30px rgba(18,34,63,0.06); color:#495057; }
+.contract-status-cards { display:grid; grid-template-columns: repeat(4,1fr); gap:14px; margin-bottom:18px; }
+.status-card { background:#fff; border-radius:14px; padding:16px; border:1px solid #f1f4f8; box-shadow:0 8px 30px rgba(18,34,63,0.06); }
+.status-card.success { border-color:#e9f7ef; }
+.status-label { color:#6c757d; font-size:13px; margin-bottom:10px; }
+.status-value { font-size:18px; font-weight:700; color:#203547; margin-bottom:8px; }
+.status-desc { color:#6c757d; font-size:13px; }
+.contract-grid { display:grid; grid-template-columns: 1.7fr 1fr; gap:18px; }
+.card { background:#fff; border-radius:14px; padding:18px; box-shadow:0 8px 30px rgba(18,34,63,0.06); }
+.section-title { font-size:16px; color:#203547; margin-bottom:14px; }
+.contract-details { display:flex; gap:18px; flex-wrap:wrap; }
+.details-column { flex:1; min-width:200px; }
+.detail-row { display:flex; justify-content:space-between; align-items:flex-start; padding:10px 0; border-bottom:1px solid #f1f6fb; }
+.detail-row span { color:#6c757d; font-size:14px; }
+.detail-row strong { color:#203547; }
+.contract-rules { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
+.contract-rules li { background:#f8fbff; padding:12px 14px; border-radius:10px; color:#495057; }
+.view-more { margin-top:12px; color:#0b69d7; cursor:pointer; font-weight:600; }
+.contract-side .doc-card { display:flex; flex-direction:column; gap:12px; }
+.doc-label { color:#6c757d; font-size:13px; }
+.doc-preview { min-height:180px; border:1px solid #e6ecf5; border-radius:14px; display:flex; align-items:center; justify-content:center; color:#0b4a8b; font-weight:700; background:#f8fbff; }
+.doc-actions { display:flex; gap:10px; }
+.btn { padding:10px 14px; border-radius:10px; border:none; cursor:pointer; }
+.btn.primary { background:#0b69d7; color:#fff; }
+.btn.outline { background:transparent; border:1px solid #e6ecf5; color:#0b4a8b; }
+.history-card .change-list { list-style:none; margin:0; padding:0; display:grid; gap:10px; }
+.change-list li { background:#f8fbff; border-radius:10px; padding:12px; color:#495057; }
+.no-changes { color:#6c757d; }
+.contract-note { margin-top:18px; padding:16px; background:#f8fbff; border-radius:12px; color:#3b6aa0; }
+@media (max-width: 960px) { .contract-status-cards, .contract-grid { grid-template-columns: 1fr; } }

@@ -1,0 +1,37 @@
+.pay-page { background: var(--bg); min-height:100vh; padding:24px; font-family: var(--font); }
+.pay-shell { max-width:1200px; margin:0 auto; }
+.pay-title { color:#0b4a8b; margin-bottom:12px; }
+.pay-grid { display:grid; grid-template-columns: 1fr 320px; gap:18px; align-items:start; }
+.pay-main .card { padding:18px; border-radius:12px; background:#fff; box-shadow: 0 8px 30px rgba(18,34,63,0.06); }
+.bill-header { display:flex; gap:18px; justify-content:space-between; margin-bottom:12px; }
+.label { color:#6c757d; font-size:13px; }
+.value { font-weight:700; color:#203547; }
+.value.due { color:#d6343a; }
+.value.total { color:#d6343a; font-size:18px; }
+.bill-body h4 { margin-top:0; }
+.bill-table { width:100%; border-collapse:collapse; margin-top:8px; }
+.bill-table th, .bill-table td { padding:10px; text-align:left; border-bottom:1px solid #f1f6fb; }
+.bill-actions { display:flex; gap:10px; margin-top:12px; }
+.btn { padding:8px 12px; border-radius:8px; cursor:pointer; }
+.btn.primary { background:#edf2f7; color:#0b69d7; border:none; }
+.btn.blue { background:#0b69d7; color:#fff; border:none; }
+
+.bill-history { margin-top:14px; }
+.history-table { width:100%; border-collapse:collapse; }
+.history-table th, .history-table td { padding:10px; border-bottom:1px solid #f1f6fb; }
+.status { padding:6px 8px; border-radius:8px; }
+.status.chưa-thanh-toán, .status.chua-thanh-toan { background:#fff6e6; color:#b46a00; }
+.status.đã-thanh-toán, .status.da-thanh-toan { background:#e9f7ef; color:#116b3a; }
+
+.pay-side .card { padding:16px; }
+.status-box { background:#fff; padding:10px; border-radius:8px; border:1px solid #f1f6fb; }
+.status-row { display:flex; align-items:center; gap:8px; }
+.dot { width:10px; height:10px; border-radius:50%; }
+.dot.unpaid { background:#ff9b9b; }
+.note { margin-top:8px; color:#3b6aa0; }
+.mt { margin-top:12px; }
+.methods { display:flex; flex-direction:column; gap:8px; margin-top:8px; }
+.method { padding:8px; border:1px dashed #e6ecf5; border-radius:8px; }
+.card-note { margin-top:10px; padding:10px; background:#f8fbff; border-radius:8px; color:#3b6aa0; }
+
+@media (max-width:900px){ .pay-grid { grid-template-columns: 1fr; } }

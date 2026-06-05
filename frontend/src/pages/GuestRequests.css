@@ -1,0 +1,41 @@
+/* Styles for Guest Requests page to match provided mock */
+.req-page { background: var(--bg); min-height:100vh; padding:24px; font-family: var(--font); }
+.req-shell { max-width:1200px; margin:0 auto; }
+.req-title { color:#0b4a8b; margin-bottom:12px; }
+.req-card-grid { display:grid; grid-template-columns: repeat(4,1fr); gap:14px; margin-bottom:18px; }
+.req-card { background:#fff; border-radius:12px; padding:16px; display:flex; align-items:center; gap:12px; box-shadow: 0 8px 30px rgba(18,34,63,0.06); }
+.req-card .icon { font-size:26px; }
+.req-card .info { flex:1; }
+.req-card .title { font-weight:700; color:#203547; }
+.req-card .desc { color:#6c757d; font-size:13px; }
+.req-card .btn { margin-left:8px; }
+.req-card.move-out { border:1px solid #eef6ff; }
+.req-card.room-change { border:1px solid #eef9f0; }
+.req-card.extension { border:1px solid #fff1e6; }
+.req-card.other { border:1px solid #f3eefc; }
+
+.history.card { margin-top:6px; }
+.history-head { display:flex; justify-content:space-between; align-items:center; margin-bottom:12px; }
+.history-head h3 { margin:0; }
+.controls { display:flex; gap:8px; align-items:center; }
+.controls input { padding:8px 10px; border-radius:8px; border:1px solid #e6ecf5; }
+.controls select { padding:8px 10px; border-radius:8px; border:1px solid #e6ecf5; }
+
+.history-table { width:100%; border-collapse:collapse; }
+.history-table th, .history-table td { padding:12px 10px; text-align:left; border-bottom:1px solid #f1f6fb; font-size:14px; }
+.history-table th { color:#6c757d; font-weight:600; }
+.history-table td.content { max-width:360px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.status { padding:6px 8px; border-radius:10px; font-size:13px; }
+.status.đang-xử-lý, .status.dang-xu-ly { background:#fff6e6; color:#b46a00; }
+.status.đã-duyệt, .status.da-duyet { background:#e9f7ef; color:#116b3a; }
+.status.đã-từ-chối, .status.da-tu-choi { background:#fff1f0; color:#b02a37; }
+.status.đã-hủy, .status.da-huy { background:#eef2f8; color:#6c757d; }
+
+.history-note { margin-top:12px; padding:12px; background:#f8fbff; border-radius:8px; color:#3b6aa0; }
+
+@media (max-width: 900px) {
+  .req-card-grid { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 520px) {
+  .req-card-grid { grid-template-columns: 1fr; }
+}

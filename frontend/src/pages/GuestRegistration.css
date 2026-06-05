@@ -1,0 +1,81 @@
+/* Styles for guest registration page to match provided mock */
+.reg-page {
+  min-height: 100vh;
+  background: var(--bg);
+  padding: 24px;
+  font-family: var(--font);
+}
+.reg-shell {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.reg-title {
+  color: #0b4a8b;
+  margin-bottom: 14px;
+  font-size: 20px;
+}
+.reg-steps {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.reg-steps .step {
+  width: 76px;
+  height: 46px;
+  border-radius: 10px;
+  background: #f1f4f8;
+  color: #6c757d;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: 12px;
+}
+.reg-steps .step.active { background: linear-gradient(90deg,#0b69d7,#0b4a8b); color: #fff; }
+.reg-steps .sep { flex: 1; height: 1px; background: transparent; }
+
+.reg-alert { padding: 12px 14px; border-radius: 10px; margin: 12px 0; }
+.reg-alert.success { background: #e9f7ef; color: #116b3a; }
+.reg-alert.error { background: #fff1f0; color: #b02a37; }
+
+.reg-grid { display: grid; grid-template-columns: 360px 1fr; gap: 20px; align-items: start; }
+.card { background: #fff; border-radius: 12px; padding: 18px; box-shadow: 0 8px 30px rgba(18,34,63,0.06); }
+
+.reg-left .card h3 { margin: 0 0 12px 0; color: #203547; }
+.reg-form label { display:block; margin-bottom:10px; }
+.reg-form label span { display:block; margin-bottom:6px; color:#495057; font-size:13px; }
+.reg-form input, .reg-form select { width:100%; padding:10px 12px; border-radius:8px; border:1px solid #e6ecf5; background:#fbfdff; }
+.two-cols { display:flex; gap:12px; }
+.two-cols label { flex:1; }
+.form-actions { display:flex; gap:12px; margin-top:8px; }
+.btn { display:inline-block; padding:10px 14px; border-radius:10px; cursor:pointer; text-decoration:none; text-align:center; }
+.btn.primary { background:#0b69d7; color:#fff; border:none; flex:1; }
+.btn.secondary { background:#edf2f7; color:#243b53; border:1px solid #e6ecf5; flex:1; }
+.btn.outline { background:transparent; border:1px solid #0b69d7; color:#0b69d7; padding:8px 12px; border-radius:8px; }
+.btn.small { padding:8px 10px; font-size:13px; }
+
+.reg-right .filters { display:flex; gap:10px; margin-bottom:12px; align-items:center; }
+.reg-right .filters input { flex:1; padding:10px 12px; border-radius:8px; border:1px solid #e6ecf5; }
+.reg-right .filters select { padding:10px 12px; border-radius:8px; border:1px solid #e6ecf5; background:#fff; }
+
+.room-list { display:flex; flex-direction:column; gap:12px; }
+.room-card { display:flex; justify-content:space-between; align-items:center; padding:14px; border-radius:10px; border:1px solid #f0f4fb; background:#fff; }
+.room-left { display:flex; flex-direction:column; gap:6px; }
+.room-num { font-weight:700; color:#0b4a8b; font-size:16px; }
+.room-meta { display:flex; gap:8px; align-items:center; }
+.badge { background:#eef6ff; color:#0b4a8b; padding:4px 8px; border-radius:8px; font-size:12px; }
+.area { color:#6c757d; font-size:13px; }
+.features { color:#6c757d; font-size:13px; }
+.room-right { text-align:right; display:flex; flex-direction:column; gap:8px; align-items:flex-end; }
+.available { color:#2b8a3e; font-size:13px; }
+.price { color:#d6343a; font-weight:700; }
+
+.pagination-simple { display:flex; justify-content:center; gap:8px; margin-top:14px; }
+.page { padding:6px 10px; border-radius:8px; border:1px solid #e6ecf5; background:#fff; }
+.page.active { background:#0b69d7; color:#fff; border-color:#0b69d7; }
+
+@media (max-width: 900px) {
+  .reg-grid { grid-template-columns: 1fr; }
+  .reg-steps { flex-wrap:wrap; }
+}
